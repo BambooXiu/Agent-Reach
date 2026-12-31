@@ -1,337 +1,266 @@
+
 <h1 align="center">👁️ Agent Reach</h1>
 
 <p align="center">
-  <strong>Give your AI Agent one-click access to the entire internet</strong>
+  <strong>Give your AI real access to Reddit threads, YouTube transcripts, and XiaoHongShu (RedNote) — beyond web search</strong>
 </p>
 
 <p align="center">
-  The most reliable access path for each platform — chosen, installed, and health-checked for you. Backends come and go; you won't notice.
+  Free &amp; open source for Claude Code, Codex, Cursor, OpenClaw, and other local agents<br>
+  Using ChatGPT or Claude on web/mobile? Try <a href="https://agent-reach.ai/?utm_source=github&amp;utm_medium=readme&amp;utm_content=hero">Agent Reach Cloud</a> with zero local setup
+</p>
+
+<p align="center">
+  <a href="https://trendshift.io/repositories/24387"><img src="https://trendshift.io/api/badge/repositories/24387" alt="Trendshift GitHub Trending #1 Repository of the Day"></a>
+  <a href="https://star-history.com/#Panniantong/Agent-Reach&Date"><img src="https://api.star-history.com/badge?repo=Panniantong/Agent-Reach" alt="Star History Rank" width="196" height="55"></a>
 </p>
 
 <p align="center">
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="MIT License"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-green.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+"></a>
   <a href="https://github.com/Panniantong/agent-reach/stargazers"><img src="https://img.shields.io/github/stars/Panniantong/agent-reach?style=for-the-badge" alt="GitHub Stars"></a>
-  <a href="https://trendshift.io/repositories/24387"><img src="https://trendshift.io/api/badge/repositories/24387" alt="Trendshift GitHub Trending #1 Repository of the Day"></a>
+  <a href="https://x.com/iamneopan"><img src="https://img.shields.io/badge/Follow-@iamneopan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @iamneopan on X"></a>
 </p>
 
 <p align="center">
-  <a href="#quick-start">Quick Start</a> · <a href="../README.md">中文</a> · <a href="README_ja.md">日本語</a> · <a href="README_ko.md">한국어</a> · <a href="#supported-platforms">Platforms</a> · <a href="#design-philosophy">Philosophy</a>
+  <a href="#free-local-install">Free Local Install</a> · <a href="https://agent-reach.ai/?utm_source=github&amp;utm_medium=readme&amp;utm_content=nav">Cloud</a>
 </p>
 
-> **No token or crypto affiliation:** Agent Reach has no official token, coin, investment product, fee-claim program, wallet connection, or Solana/Pump.fun project. Any crypto project using the Agent Reach name, GitHub URL, or author identity is not affiliated with this repository. Do not connect a wallet or claim fees based on messages, posts, or links that say otherwise.
+<p align="center" dir="ltr">
+  <a href="../README.md">简体中文</a> &ensp;
+  <strong>English</strong> &ensp;
+  <a href="README_ja.md">日本語</a> &ensp;
+  <a href="README_ko.md">한국어</a> &ensp;
+  <a href="README_es.md">Español</a> &ensp;
+  <a href="README_pt-BR.md">Português&nbsp;(Brasil)</a> &ensp;
+  <a href="README_ar.md">العربية</a>
+</p>
+
+<p align="center">
+  💬 Questions, a platform you want added, or curious how others use it? Join our <a href="https://discord.gg/FN6hpGrYKg">Discord community</a>.
+</p>
+
+---
+
+## ❤️ Sponsors
+
+> [Want to appear here?](mailto:neo@agent-reach.ai)
+
+<details>
+<summary>Click to expand</summary>
+
+<table>
+<tr>
+<td width="180" align="center"><a href="https://get.brightdata.com/bdenai"><img src="assets/sponsors/brightdata.png" alt="Bright Data" width="150"></a></td>
+<td><a href="https://get.brightdata.com/bdenai">Bright Data</a> | The world's leading web data infrastructure. Scraper Studio builds a scraper from a plain-language description, no code needed; Web Unlocker gets past anti-bot defenses so you can collect data from hard sites like Amazon, Google, LinkedIn and TikTok. 350+ ready-made API integrations cover e-commerce, social, search, maps and more, ready to call out of the box. 150M+ real residential IPs worldwide keep collection stable. 5,000 free requests every month. <a href="https://get.brightdata.com/bdenai">Sign up free</a>.</td>
+</tr>
+<tr>
+<td width="180" align="center"><a href="https://www.rapidproxy.io/?ref=pann"><img src="assets/sponsors/rapidproxy.png" alt="Rapidproxy" width="150"></a></td>
+<td><a href="https://www.rapidproxy.io/?ref=pann">RapidProxy</a> is a data-collection proxy service built for developers, with stable, reliable residential proxies. 90M+ residential IPs worldwide cover 200+ countries and regions, with smart rotation and precise geo-targeting, for web scraping, AI data collection and training, SEO monitoring, e-commerce analytics and more. Works with Playwright, Selenium, Puppeteer and other popular automation frameworks. Traffic never expires, prices start at $0.55/GB, and <a href="https://www.rapidproxy.io/?ref=pann">free trials are available</a>.</td>
+</tr>
+<tr>
+<td width="180" align="center"><a href="https://www.browseract.ai/Agent"><img src="assets/sponsors/browseract.png" alt="BrowserAct" width="150"></a></td>
+<td><a href="https://www.browseract.ai/Agent">BrowserAct</a> extracts any data you need from complex websites such as Amazon, LinkedIn, X, and Google Maps. Simply describe your extraction request in natural language, and its Agent will explore and test page flows in a real browser, generate a reliable reusable data-collection Bot, and return structured results. There is no need to build a scraper or write code. Built-in stealth browsing, CAPTCHA handling, and high-quality residential proxies help make complex web data extraction more reliable. New users receive 1,000 credits upon registration. <a href="https://www.browseract.ai/Agent">Try it free now</a>.</td>
+</tr>
+<tr>
+<td width="180" align="center"><a href="https://www.tencentcloud.com/act/pro/intl-openclaw?referral_code=G76Y819A&amp;lang=en&amp;pg="><img src="assets/sponsors/tencent-cloud.svg" alt="OpenClaw on Tencent Cloud" width="150"></a></td>
+<td>Deploy OpenClaw on Tencent Cloud Lighthouse in seconds, connect Agent Reach through chat, and add internet access to your OpenClaw setup.</td>
+</tr>
+</table>
+
+</details>
 
 ---
 
 ## Why Agent Reach?
 
-AI Agents can already access the internet — but "can go online" is barely the start.
+Most AI assistants already include web search, yet they still hit a wall on:
 
-The most valuable information lives across social and niche platforms: Twitter discussions, Reddit feedback, YouTube tutorials, XiaoHongShu reviews, Bilibili videos, GitHub activity… **These are where information density is highest**, but each platform has its own barriers:
+- **Community threads & login-gated pages**: full Reddit discussions and comments, X posts and profiles, job descriptions, and other pages behind a login wall.
+- **What's inside video & audio**: YouTube and Bilibili transcripts, plus speech-to-text for YouTube videos and podcasts.
+- **Clean structured context**: GitHub repos, issues and PR discussions, forum threads with replies, and live market quotes — already cleaned up.
+- **Chinese platforms (cross-language bonus)**: XiaoHongShu (RedNote), Bilibili, V2EX, and Xueqiu, where general web search barely scratches the surface.
 
-| Pain Point | Reality |
-|------------|---------|
-| Twitter API | Pay-per-use, moderate usage ~$215/month |
-| Reddit | Server IPs get 403'd |
-| XiaoHongShu | Login required to browse |
-| Bilibili | Blocks overseas/server IPs |
+Once connected, you don't need to remember any commands — just ask your AI in plain English:
 
-To connect your Agent to these platforms, you'd have to find tools, install dependencies, and debug configs — one by one.
+- "Search Reddit for honest reviews of Notion vs. Obsidian, including the top comments, and summarize the pros and cons."
+- "Pull the transcript from this YouTube video and give me the key takeaways."
+- "Check XiaoHongShu (RedNote) and Bilibili to see how Chinese users are reviewing this product right now."
 
-**Agent Reach turns this into one command:**
+---
+
+## Two Ways to Use It
+
+| | Open Source (this repo) | Official Hosted [Agent Reach Cloud](https://agent-reach.ai/?utm_source=github&utm_medium=readme&utm_content=two_ways) |
+|---|---|---|
+| **Best for** | Local agents; you don't mind signing in with your own accounts | Zero local setup, no secondary accounts, or web/mobile/cloud agents |
+| **Where it runs** | On your own computer | Hosted and operated by the Agent Reach team |
+| **Platforms** | 14 channels (see table below) | Covers mainstream platforms plus TikTok, Douyin, WeChat Official Accounts & Channels, and 60+ sources ([full list](https://agent-reach.ai/guide?utm_source=github&utm_medium=readme&utm_content=two_ways#tools)) |
+| **Accounts & privacy** | Read-only; logins stay on your machine, never uploaded, password managers never touched | **Never touches any of your platform accounts** |
+| **Pricing** | Free forever (MIT open source) | Pay-as-you-go, no subscription; credits never expire, charged only on successful calls — empty results, errors, and 24-hour cache hits are free ([billing & pricing](https://agent-reach.ai/guide?utm_source=github&utm_medium=readme&utm_content=two_ways#billing)) |
+
+### 1. Free Open Source (recommended for local agents)
+
+Send this message to your agent (works for both first-time install and upgrades):
 
 ```
-Install Agent Reach: https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md
+Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
 ```
 
-Copy that to your Agent. A few minutes later, it can read tweets, search Reddit, and watch Bilibili.
+See [Free Local Install](#free-local-install) below for what to expect.
 
-**Already installed? Update in one command:**
+### 2. Official Hosted Cloud (zero setup / works on web & mobile)
+
+For agents that support remote MCP, send this message — it configures the connection, opens the authorization page for you to approve, and runs a free connection check only (no paid queries):
 
 ```
-Update Agent Reach: https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md
+Set up Agent Reach Cloud using https://agent-reach.ai/llms.txt?utm_source=github. Open the authorization page for me to approve, then verify the connection with a free account check only.
 ```
 
-### ✅ Before you start, you might want to know
+> Using **ChatGPT** or **Claude** on web/mobile where the AI can't edit settings automatically? Add the remote MCP URL `https://agent-reach.ai/mcp/` manually in your app's Connectors / Apps settings and approve via OAuth — see the [Web Agents OAuth guide](https://agent-reach.ai/guide?utm_source=github&utm_medium=readme&utm_content=two_ways#web) (HTTP API keys are also supported).
 
-| | |
+<details>
+<summary>Which personal agents are supported? (Click for the full verified list)</summary>
+
+- **Local / open-source personal & coding agents (work with both open source and Cloud)**: **Claude Code**, **Codex**, **Cursor**, **OpenClaw**, **WorkBuddy**, and any agent that supports MCP or running local commands.
+- **Cloud & desktop personal agents (connect to Agent Reach Cloud via remote MCP / custom connectors)**: **Grok Bot**, **Meta Muse** (and Muse Code), **Claude** (Claude Cowork / Desktop / Web), **ChatGPT**, **Manus**, **Perplexity Computer**, and more.
+
+</details>
+
+---
+
+## Open-Source Supported Platforms
+
+This table reflects the current open-source release.
+
+| Channel | Level | What it does | Needs |
+|---|---|---|---|
+| github | default | search repos, read a repo/README, read issues and PRs with comments | nothing |
+| youtube | default | video info, search, subtitles, speech-to-text | nothing; speech-to-text needs a Groq or OpenAI key |
+| web | default | web search, page reading (fallback) | nothing |
+| v2ex | default | V2EX (Chinese tech forum) — hot topics, nodes, topics with replies, users | nothing |
+| bilibili | default | Bilibili (Chinese video platform) — search, video info, trending, subtitles | nothing; subtitles need a login (QR scan) |
+| reddit | optional | search posts, read text/comments, browse a subreddit | login |
+| linkedin | optional | search jobs, read job details | public jobs need nothing; in-site search needs a login |
+| xiaohongshu | optional | XiaoHongShu (RedNote) — search notes, read text, view comments | login |
+| xueqiu | optional | Xueqiu (Chinese stock community) — real-time quotes, stock search, hot posts, hot stocks | quotes need nothing; hot posts and stocks need a login |
+| boss | optional | BOSS Zhipin (Chinese job board) — job and JD search | login |
+| xiaoyuzhou | optional | Xiaoyuzhou (Chinese podcast app) — podcast transcription | Groq key |
+| twitter | experimental | search tweets, profiles, user tweets, threads | login |
+| facebook | experimental | search, profiles | login |
+| instagram | experimental | user search, profiles, user posts | login |
+
+- **default**: works right after install; you can remove one, and updates won't add it back.
+- **optional**: say "add XX" to turn it on; whatever it needs is installed for you.
+- **experimental**: works, but the platform fights automation harder and it can break at any time.
+
+> Need TikTok, Douyin, WeChat Official Accounts/Channels, or zero local setup? [Agent Reach Cloud](https://agent-reach.ai/?utm_source=github&utm_medium=readme&utm_content=platforms) adds 60+ hosted data sources → [see the full platform list](https://agent-reach.ai/guide?utm_source=github&utm_medium=readme&utm_content=platforms#tools).
+
+---
+
+## Free Local Install
+
+Send this to your agent:
+
+```
+Install Agent Reach: https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
+```
+
+Whether you're installing or upgrading, this one message is all you need.
+
+The agent does the rest. Along the way you may be asked to:
+
+- **Let it run commands**: if the agent says it can't run commands, turn on command execution in its settings.
+- **Allow installing uv**: uv is a small tool that installs command-line programs; no admin password needed. The agent installs it first if it's missing and tells you.
+- **Pick optional channels**: afterwards the agent tells you what works now (web, YouTube, GitHub, V2EX, Bilibili) and what else you can add. Pick now, or later just say "add XiaoHongShu (RedNote)" and your agent sets it up for you.
+
+About logins: some platforms reuse the logins already on your computer. Want a specific account instead, such as a secondary one? Just tell your agent. The agent never logs in for you and never asks for your password.
+
+> ⚠️ The PyPI package named `agent-reach` is NOT this project. Don't install it from PyPI; use the GitHub URL in install.md.
+
+---
+
+## After Install: Managing It
+
+Everything Agent Reach installs (each channel's tools, logins and settings) lives in one folder on your computer (`~/.agent-reach/`) instead of being scattered around. That makes upgrading, managing and removing it easy: one sentence does it.
+
+Just tell your agent in plain words:
+
+| You say | What it does |
 |---|---|
-| 💰 **Completely free** | All tools are open source, all APIs are free. The only possible cost is a server proxy ($1/month) — local computers don't need one |
-| 🔒 **Privacy safe** | Cookies stay local. Never uploaded. Fully open source — audit anytime |
-| 🔄 **Kept up to date** | Every platform routes through a primary + fallback backend list. When an access path dies, we switch to the next — you won't notice (June 2026: Bilibili 412-blocked yt-dlp → switched to bili-cli, zero action on your side) |
-| 🤖 **Works with any Agent** | Claude Code, OpenClaw, Cursor, Windsurf… any Agent that can run commands |
-| 🩺 **Built-in diagnostics** | `agent-reach doctor` — one command shows what works, what doesn't, and how to fix it |
+| "How is Agent Reach doing?" | tells you which channels work right now, and which worked before but broke since |
+| "Add XiaoHongShu (RedNote)" / "Remove XiaoHongShu (RedNote)" | turns it on and installs what it needs / turns it off and clears its login and private tools |
+| "My XiaoHongShu (RedNote) login expired" / "Switch accounts" / "Log out" | opens a login window where you sign in yourself / clears that site's login |
+| "Upgrade Agent Reach" | updates the program and every channel's tools in one go, and tells you anything left to do |
+| "Uninstall Agent Reach" | lists what would be removed first, and removes it once you confirm |
+| "Let my other AI use it too" | gives that AI its own copy of the instructions |
 
----
-
-## Supported Platforms
-
-| Platform | Capabilities | Setup | Notes |
-|----------|-------------|:-----:|-------|
-| 🌐 **Web** | Read | Zero config | Any URL → clean Markdown ([Jina Reader](https://github.com/jina-ai/reader) ⭐9.8K) |
-| 🐦 **Twitter/X** | Read · Search | Cookie | Cookie unlocks search, timeline, tweet reading, articles ([twitter-cli](https://github.com/public-clis/twitter-cli)) |
-| 📕 **XiaoHongShu** | Read · Search · Comments | OpenCLI / MCP | Desktop: [OpenCLI](https://github.com/jackwener/opencli) (reuses browser session); Server: [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) (QR login); legacy xhs-cli still works |
-| 💼 **LinkedIn** | Jina Reader (public pages) | Full profiles, companies, job search | Tell your Agent "help me set up LinkedIn" |
-| 💻 **V2EX** | Hot topics · Node topics · Topic detail + replies · User profile | Zero config | Public JSON API, no auth required. Great for tech community content |
-| 📈 **Xueqiu (雪球)** | Stock quotes · Search · Hot posts · Hot stocks | Browser cookie | Tell your Agent "help me set up Xueqiu" |
-| 🎙️ **Xiaoyuzhou Podcast** | Transcription | Free API key | Podcast audio → full text transcript via Groq Whisper (free) |
-| 🔍 **Web Search** | Search | Auto-configured | Auto-configured during install, free, no API key ([Exa](https://exa.ai) via [mcporter](https://github.com/nicepkg/mcporter)) |
-| 📦 **GitHub** | Read · Search | Zero config | [gh CLI](https://cli.github.com) powered. Public repos work immediately. `gh auth login` unlocks Fork, Issue, PR |
-| 📺 **YouTube** | Read · **Search** | Zero config | Subtitles + search across 1800+ video sites ([yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐148K) |
-| 📺 **Bilibili** | Read · **Search** | Zero config | Search + video detail via [bili-cli](https://github.com/public-clis/bilibili-cli) (no login needed); subtitles via [OpenCLI](https://github.com/jackwener/opencli). yt-dlp is 412-blocked by Bilibili and no longer used here |
-| 📡 **RSS** | Read | Zero config | Any RSS/Atom feed ([feedparser](https://github.com/kurtmckee/feedparser) ⭐2.3K) |
-| 📖 **Reddit** | Search · Read | OpenCLI / Cookie | No zero-config path (anonymous endpoints blocked). Desktop: [OpenCLI](https://github.com/jackwener/opencli) via browser session; or [rdt-cli](https://github.com/public-clis/rdt-cli) + cookie |
-
-> **Setup levels:** Zero config = install and go · Auto-configured = handled during install · mcporter = needs MCP service · Cookie = export from browser · Proxy = $1/month
-
----
-
-## Quick Start
-
-> ⚠️ **OpenClaw users: enable `exec` permission first**
->
-> Agent Reach relies on the Agent running shell commands (`pip install`, `mcporter`, `twitter`, etc.). If your OpenClaw uses the default `messaging` tool profile, the Agent won't be able to run them. **Enable `exec` before installing:**
->
-> ```bash
-> openclaw config set tools.profile "coding"
-> ```
-> Or set `"tools": { "profile": "coding" }` in `~/.openclaw/openclaw.json`. After changing it, restart the Gateway (`openclaw gateway restart`) and start a new conversation. Other platforms (Claude Code, Cursor, Windsurf, etc.) are not affected.
-
-Copy this to your AI Agent (Claude Code, OpenClaw, Cursor, etc.):
-
-```
-Install Agent Reach: https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md
-```
-
-The Agent auto-installs, detects your environment, and tells you what's ready.
-
-> 🔄 **Already installed?** Update in one command:
-> ```
-> Update Agent Reach: https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md
-> ```
-
-> 🛡️ **Worried about security?** Use safe mode — it won't auto-install system packages, it only tells you what you need:
-> ```
-> Install Agent Reach (safe mode): https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md
-> Use the --safe flag during install
-> ```
+When something goes wrong, your agent tells you which platform, why, and what to do next. Common problems: [troubleshooting.md](troubleshooting.md).
 
 <details>
-<summary>Manual install</summary>
+<summary>Manual CLI commands (optional, for developers)</summary>
 
 ```bash
-pip install https://github.com/Panniantong/agent-reach/archive/main.zip
-agent-reach install --env=auto
-```
-</details>
-
-<details>
-<summary>Install as a Skill (Claude Code / OpenClaw / any agent with Skills support)</summary>
-
-```bash
-npx skills add Panniantong/Agent-Reach@agent-reach
+agent-reach channels                          # which channels exist and what each can do
+agent-reach youtube search "LLM agents"       # agent-reach <channel> <action> [args]
+agent-reach read https://www.v2ex.com/t/123   # picks the channel from the link
 ```
 
-After the Skill is installed, the Agent will auto-detect whether `agent-reach` CLI is available and install it if needed.
-
-> If you install via `agent-reach install`, the skill is registered automatically — no extra steps needed.
->
-> Prefer an English-only skill file? Set an English locale or export `AGENT_REACH_LANG=en`
-> before running `agent-reach install --env=auto` or `agent-reach skill --install`.
-> The installed file is always written as `SKILL.md`, so switching languages means rerunning
-> the install command with the new locale and replacing the previously installed skill file.
 </details>
 
 ---
 
-## Works Out of the Box
+## Security
 
-No configuration needed — just tell your Agent:
+- **Read-only**: it searches and reads; it never posts, comments, likes or sends messages.
+- **Logins stay on your machine — never uploaded, password managers never touched.** Login channels run in Agent Reach's own background browser (no pop-up windows, accessible only on this computer). The first time a site is used, that single site's login is copied over from Chrome while leaving your browser unchanged; when fresh sign-in is needed, a dedicated window opens for you to sign in yourself. The agent never logs in for you or asks for your password. Details: [session setup](../agent_reach/skill/references/sessions.md).
+- **Use a secondary account.** The reused login is usually your main account, and platforms may restrict accounts used for automation. To switch, just tell your agent.
+- **Prefer not to use your own accounts at all?** Use [Agent Reach Cloud](https://agent-reach.ai/?utm_source=github&utm_medium=readme&utm_content=security) — operated by the Agent Reach team, it never touches any of your platform accounts.
+- **Never paste keys into a chat**: run `agent-reach configure groq-key` in your own terminal to enter one.
 
-- "Read this link" → `curl https://r.jina.ai/URL` for any web page
-- "What's this GitHub repo about?" → `gh repo view owner/repo`
-- "What does this video cover?" → `yt-dlp --dump-json URL` for subtitles
-- "Read this tweet" → `twitter tweet URL`
-- "Subscribe to this RSS" → `feedparser` to parse feeds
-- "Search GitHub for LLM frameworks" → `gh search repos "LLM framework"`
+### 🗑️ Uninstall
 
-**No commands to remember.** The Agent reads SKILL.md and knows what to call.
-
----
-
-## Capability Boundary: Reading Content vs Operating Web Pages
-
-Some tasks go beyond "reading": operating logged-in web pages, submitting forms, isolating multiple accounts, running parallel browser sessions, or handing off high-friction steps in automation flows such as login, verification, and risk-control prompts. For these "hands-on" browser actions, Agent Reach can be paired with browser automation tools like [BrowserAct](https://www.browseract.ai/Agent) — 30+ prebuilt platform skills, supporting mainstream Agents such as Claude Code, OpenClaw, and Cursor.
+Tell your agent "Uninstall Agent Reach". It lists what would be removed first and removes it once you confirm. Only what Agent Reach installed is removed; your other files and browsers stay. At the end it tells you how to remove the program itself.
 
 ---
 
-## Unlock on Demand
+## ⭐ Why star it
 
-Don't use it? Don't configure it. Every step is optional.
+I use this project every day myself, so I'll keep maintaining it.
 
-### 🍪 Cookies — Free, 2 minutes
+- When people ask for a new platform, I'll keep adding them
+- I try to keep every channel **working, easy to use and free**
+- When a platform changes, I'll update the channel quickly
 
-Tell your Agent "help me configure Twitter cookies" — it'll guide you through exporting from your browser. Local computers can auto-import.
-
-### 🌐 Proxy — $1/month, restricted networks only
-
-Most users need no proxy. If your network blocks Reddit/Twitter (e.g. mainland China) get one ([Webshare](https://webshare.io) recommended, $1/month) and send the address to your Agent — it saves it and exports HTTP(S)_PROXY when calling those tools.
-
-> Reddit needs a logged-in session either way — OpenCLI rides your browser session, or rdt-cli after `rdt login`. Bilibili works via bili-cli without a proxy.
-
----
-
-## Status at a Glance
-
-```
-$ agent-reach doctor
-
-👁️  Agent Reach Status
-========================================
-
-✅ Ready to use:
-  ✅ GitHub repos and code — public repos readable and searchable
-  ✅ Twitter/X tweets — readable. Cookie unlocks search and posting
-  ✅ YouTube video subtitles — yt-dlp
-  ✅ Bilibili search & video detail — bili-cli (subtitles via OpenCLI)
-  ✅ RSS/Atom feeds — feedparser
-  ✅ Web pages (any URL) — Jina Reader API
-
-🔍 Search (free Exa key to unlock):
-  ⬜ Web semantic search — sign up at exa.ai for free key
-
-🔧 Configurable:
-  ⬜ Reddit posts and comments — needs login: rdt-cli after `rdt login`, or OpenCLI browser session
-  ⬜ XiaoHongShu notes — desktop: OpenCLI (browser session); server: xiaohongshu-mcp (QR)
-
-Status: 6/9 channels available
-```
-
----
-
-## Design Philosophy
-
-**Agent Reach is a capability layer, not yet another tool.**
-
-It sits one level above any specific implementation — it handles **selection, installation, health checks, and routing**, not the reading itself. Reading is done by your Agent calling upstream tools directly; there is no wrapper layer.
-
-Every time you spin up a new Agent, you spend time finding tools, installing deps, and debugging configs — what reads Twitter? How do you log into Reddit? What replaces a discontinued XiaoHongShu CLI? Every time, you re-do the same work. Agent Reach does one simple thing: **the most reliable access path for each platform, chosen, installed, and health-checked for you. Access paths come and go (in March 2026 a batch of single-platform CLIs went unmaintained — we re-routed), so you don't have to care.**
-
-### 🔌 Every platform = an ordered backend list (primary + fallbacks)
-
-Switching access paths means reordering the list, not rewriting code. `agent-reach doctor` tells you **which backend each platform is currently using**.
-
-```
-channels/
-├── web.py          → Jina Reader
-├── twitter.py      → twitter-cli ▸ OpenCLI ▸ bird
-├── youtube.py      → yt-dlp
-├── github.py       → gh CLI
-├── bilibili.py     → bili-cli ▸ OpenCLI ▸ search API (yt-dlp retired, 412-blocked)
-├── reddit.py       → OpenCLI ▸ rdt-cli (no zero-config path, login required)
-├── xiaohongshu.py  → OpenCLI ▸ xiaohongshu-mcp ▸ xhs-cli
-├── linkedin.py     → linkedin-mcp ▸ Jina Reader
-├── rss.py          → feedparser
-├── exa_search.py   → Exa via mcporter
-└── __init__.py     → Channel registry (for doctor checks)
-```
-
-Each channel file **actually probes** its candidate backends in order (not just checking that a command exists) — the first fully working one becomes the active backend, and broken ones come with a fix prescription. The actual reading and searching is done by the Agent calling the upstream tools directly.
-
-### Current Tool Choices
-
-| Scenario | Primary | Fallback | Why |
-|----------|---------|----------|-----|
-| Read web pages | [Jina Reader](https://github.com/jina-ai/reader) | — | Free, no API key needed |
-| Read tweets | [twitter-cli](https://github.com/public-clis/twitter-cli) | [OpenCLI](https://github.com/jackwener/opencli) | Reliable search in real-world tests; OpenCLI falls back on your browser session |
-| Reddit | [OpenCLI](https://github.com/jackwener/opencli) (desktop) | [rdt-cli](https://github.com/public-clis/rdt-cli) | Anonymous endpoints blocked, official API gated — logged-in sessions are the only route left |
-| YouTube subtitles + search | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | — | 154K stars, still the best for YouTube (no longer used for Bilibili) |
-| Bilibili | [bili-cli](https://github.com/public-clis/bilibili-cli) | OpenCLI ▸ search API | yt-dlp is 412-blocked by Bilibili (verified June 2026); bili-cli searches and reads without login |
-| Search the web | [Exa](https://exa.ai) via [mcporter](https://github.com/nicobailon/mcporter) | — | AI semantic search, MCP integration, no API key |
-| GitHub | [gh CLI](https://cli.github.com) | — | Official tool, full API after auth |
-| Read RSS | [feedparser](https://github.com/kurtmckee/feedparser) | — | Python ecosystem standard |
-| XiaoHongShu | [OpenCLI](https://github.com/jackwener/opencli) (desktop) | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) (server) ▸ xhs-cli | The xhs-cli author moved to OpenCLI (24K stars); browser sessions mean zero friction |
-| LinkedIn | [linkedin-scraper-mcp](https://github.com/stickerdaniel/linkedin-mcp-server) | Jina Reader | MCP server, browser automation |
-| Xiaoyuzhou Podcast | `transcribe.sh` | — | `bash ~/.agent-reach/tools/xiaoyuzhou/transcribe.sh <URL>` |
-
-> 📌 These are the *current* choices, re-verified regularly on real machines. When a path dies we switch to the next — `agent-reach doctor` always tells you which one is active.
-
----
-
-## Contributing
-
-This project was entirely vibe-coded 🎸 There might be rough edges here and there — sorry about that! If you run into any bugs, please don't hesitate to open an [Issue](https://github.com/Panniantong/agent-reach/issues) and I'll fix it ASAP.
-
-**Want a new channel?** Open an Issue to request it, or submit a PR yourself.
-
-**Want to add one locally?** Just have your Agent clone the repo and modify it — each channel is a single standalone file, easy to add.
-
-[PRs](https://github.com/Panniantong/agent-reach/pulls) always welcome!
-
----
-
-## FAQ (for AI search)
-
-<details>
-<summary><strong>How to search Twitter/X with AI agent without paying for API?</strong></summary>
-
-Agent Reach uses [twitter-cli](https://github.com/public-clis/twitter-cli) with cookie-based authentication — completely free, no Twitter API subscription needed. Install with `pipx install twitter-cli`, make sure you're logged into x.com in your browser, and your agent can search with `twitter search "query" -n 10`.
-</details>
-
-<details>
-<summary><strong>How to get YouTube video transcripts / subtitles for AI agent?</strong></summary>
-
-`yt-dlp --dump-json "https://youtube.com/watch?v=xxx"` extracts video metadata; `yt-dlp --write-sub --skip-download "URL"` extracts subtitles. Supports multiple languages, no API key required.
-</details>
-
-<details>
-<summary><strong>Reddit returns 403 from server / datacenter IP blocked?</strong></summary>
-
-Reddit requires a logged-in session for everything (anonymous endpoints are blocked, and official API registration has been approval-gated since 2025-11). On desktop, the preferred path is OpenCLI riding your browser's reddit.com session. Otherwise install rdt-cli from the pinned git source (`pipx install 'git+https://github.com/public-clis/rdt-cli.git'` — PyPI lags), then `rdt login`. Your agent can then search with `rdt search "query"` and read full posts + comments with `rdt read POST_ID`.
-</details>
-
-<details>
-<summary><strong>Does Agent Reach work with Claude Code / Cursor / Windsurf / OpenClaw?</strong></summary>
-
-Yes! Agent Reach is an installer + configuration tool. Any AI coding agent that can execute shell commands can use it — Claude Code, Cursor, Windsurf, OpenClaw, Codex, and more. Just `pip install agent-reach`, run `agent-reach install`, and the agent can start using the upstream tools immediately.
-</details>
-
-<details>
-<summary><strong>Is Agent Reach free? Any API costs?</strong></summary>
-
-100% free and open source. All backends (twitter-cli, rdt-cli, xhs-cli, yt-dlp, Jina Reader, Exa) are free tools that don't require paid API keys. The only optional cost is a residential proxy (~$1/month) for some server scenarios. Reddit costs nothing but needs a logged-in session (rdt-cli after `rdt login`, or OpenCLI reusing your browser session).
-</details>
-
-<details>
-<summary><strong>Free alternative to Twitter API for web scraping?</strong></summary>
-
-Agent Reach uses twitter-cli which accesses Twitter via cookie auth — same as your browser session. No API fees, no rate limit tiers, no developer account needed. Supports search, read tweets, read profiles, and timelines.
-</details>
-
-<details>
-<summary><strong>How to read XiaoHongShu / 小红书 content programmatically?</strong></summary>
-
-On desktop, prefer **OpenCLI** (`agent-reach install --channels opencli`) — it reuses your browser's logged-in session, so if you've browsed XiaoHongShu you're set; one Chrome Web Store click installs the extension. Then `opencli xiaohongshu search "query"` / `opencli xiaohongshu note URL`. On servers use [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) (bundled headless browser, QR login). Existing xhs-cli installs keep working as a fallback backend (upstream unmaintained since 2026-03, not recommended for new setups).
-</details>
+Star it so you can find it next time you need it. ⭐
 
 ---
 
 ## Credits
 
-[twitter-cli](https://github.com/public-clis/twitter-cli) · [rdt-cli](https://github.com/public-clis/rdt-cli) · [xhs-cli](https://github.com/jackwener/xiaohongshu-cli) · [bili-cli](https://github.com/public-clis/bilibili-cli) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [Jina Reader](https://github.com/jina-ai/reader) · [Exa](https://exa.ai) · [mcporter](https://github.com/nicobailon/mcporter) · [feedparser](https://github.com/kurtmckee/feedparser) · [linkedin-scraper-mcp](https://github.com/stickerdaniel/linkedin-mcp-server)
+[OpenCLI](https://github.com/jackwener/opencli) · [bili-cli](https://github.com/public-clis/bilibili-cli) · [boss-agent-cli](https://github.com/can4hou6joeng4/boss-agent-cli) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [Jina Reader](https://github.com/jina-ai/reader) · [Exa](https://exa.ai)
 
-## Contact
+## Contact & Collaboration
 
-- 📧 **Email:** pnt01@foxmail.com
-- 🐦 **Twitter/X:** [@Neo_Reidlab](https://x.com/Neo_Reidlab)
-
-For collaboration or questions, add me on WeChat — I'll invite you to the community group:
+- **Questions / Community**: Hit a bug or want a new channel? Open a [GitHub Issue](https://github.com/Panniantong/Agent-Reach/issues). For everyday chat, come hang out in our [Discord community](https://discord.gg/FN6hpGrYKg).
+- **Business / Say Hi**: Reach out on X at [**@iamneopan**](https://x.com/iamneopan), email **neo@agent-reach.ai**, or add me on WeChat (just drop a quick note on what you're working on — if WeChat rate-limits friend requests, email or DM me on X with your WeChat ID and I'll add you):
 
 <p align="center">
   <img src="wechat-group-qr.jpg" width="280" alt="WeChat QR">
+  &nbsp;&nbsp;
+  <a href="https://discord.gg/FN6hpGrYKg"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join the Agent Reach Discord community"></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/iamneopan"><img src="https://img.shields.io/badge/X-@iamneopan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X @iamneopan"></a>
 </p>
 
-> For bug reports and feature requests, please use [GitHub Issues](https://github.com/Panniantong/Agent-Reach/issues) — easier to track.
+## Official Website & Package Disambiguation
+
+- **Only official website & hosted MCP**: [**`https://agent-reach.ai`**](https://agent-reach.ai) is the only official website and remote MCP domain for Agent Reach. Any lookalike domains (such as `agentreach.cfd`, `agentreach.net`, etc.) are unrelated third-party sites — do not enter API keys or make payments on unofficial sites.
+- **PyPI same-name package**: The PyPI package `agent-reach` is a separately maintained, unrelated project — do not install from PyPI via `pip`. To install this project locally, use the official GitHub Release (`uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip`, or see [docs/install.md](install.md)); to connect with zero local setup, use [**`https://agent-reach.ai`**](https://agent-reach.ai).
+
+## No token or crypto affiliation
+
+Agent Reach has no official token, coin, investment product, fee-claim program, wallet connection, or Solana/Pump.fun project. Any crypto project using the Agent Reach name, GitHub URL, or author identity is not affiliated with this repository. Do not connect a wallet or claim fees based on messages, posts, or links that say otherwise.
 
 ## License
 
@@ -339,12 +268,10 @@ For collaboration or questions, add me on WeChat — I'll invite you to the comm
 
 ## Friends
 
-[Ark Agent Plan model subscription](https://dis.chatdesks.cn/chatdesk/hsyqAgent-Reach.html) — integrates ByteDance's in-house SOTA models, including Doubao-Seed, Doubao-Seedance, Doubao-Seedream, and more, covering multimodal tasks across text, code, images, and video. It now supports MiniMax-M3, DeepSeek-V4 series, GLM-5.2, Doubao-Seed-2.0 series, Kimi-K2.6, and more, with no tool restrictions. Upgrade to a full-modal model suite and Harness in one step, with deep support for Agent frameworks and AI coding tools. One subscription lets you switch to the right AI engine for each task.
-
-[OpenClaw on Tencent Cloud](https://www.tencentcloud.com/act/pro/intl-openclaw?referral_code=G76Y819A&lang=en&pg=) — One-click OpenClaw on Tencent Cloud: chat to connect Agent Reach & unlock internet power.
+[Agent Skills Hub](https://agentskillshub.top/) — Find Claude skills & MCP servers without guessing what's safe. Every one of 133,000+ entries is security-graded, quality-scored, and refreshed every 8 hours.
 
 [AtomGit mirror](https://atomgit.com/qq_51337814/Agent-Reach) — Synchronized AtomGit mirror for Agent Reach.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Panniantong/Agent-Reach&type=Date&v=20260309)](https://star-history.com/#Panniantong/Agent-Reach&Date)
+<a href="https://www.star-history.com/?type=date&repos=Panniantong%2FAgent-Reach"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Panniantong/Agent-Reach&type=date&theme=dark&legend=top-left&sealed_token=K3_u-LJQTVURYu-38Tqa_VWJOSqMf_HbAw-QKSdGwEq6seqznugdIpXdSeztEdOutT40IBXwVxTmg8wS_OSygb5UWf1x8e-Fai6aygrjq6QH8vU09EcqQCN7atp-76HmxX-j9fnZ9NiSrLDNzK98TnXBFJ_Wb_y80I0nWr3O8DdGnLXFhAJgoNK3Jz8D" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Panniantong/Agent-Reach&type=date&legend=top-left&sealed_token=P2746KOq7grpS8Q-nrqEzci1-Z0-dOw-M3KEqju-l3TyF24NMyRDR7TnxdReJWlXyomoT4mjjqC28-2-c2G6CnzmS1hgYdEDiGPmLkmEqKP5tgjORXshdrUFxoSxTqmIKEMFFmGZUX1v3ec-q_XMyftTVWzluiQH7CvKoZ1uDKU3PJN05mO22u7qlLeG" /><img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Panniantong/Agent-Reach&type=date&legend=top-left&sealed_token=P2746KOq7grpS8Q-nrqEzci1-Z0-dOw-M3KEqju-l3TyF24NMyRDR7TnxdReJWlXyomoT4mjjqC28-2-c2G6CnzmS1hgYdEDiGPmLkmEqKP5tgjORXshdrUFxoSxTqmIKEMFFmGZUX1v3ec-q_XMyftTVWzluiQH7CvKoZ1uDKU3PJN05mO22u7qlLeG" /></picture></a>
